@@ -33,8 +33,8 @@ java Main
 
 ![Volvo truck and Nissan electric car with their drivers](docs/screenshots/truck-and-electric.png)
 
-## Reflection
+Reflection
 
-Inheritance let me write the code for printing the brand and year once. Overriding was useful for the Nissan. It still prints the number of doors like any other car, but it starts an electric motor.
+I learned how to use inheritance and abstract classes in Java. Inheritance helped me avoid writing the same code for every vehicle. I also used method overriding to make each vehicle start and stop its engine differently.
 
-The tricky part was deciding where to use `protected` and where to leave out the modifier. Both work here because all the classes are in the same package. I used `protected` for `brand` so subclasses can still use it in another package. The driver methods in `Vehicle` use default access because only this package needs them. The year and driver fields stay private.
+The hardest part for me was understanding the difference between protected and default access modifiers. After working with different classes, I understood when to use them and how they affect access to fields and methods.
